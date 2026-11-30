@@ -2,7 +2,7 @@
 
 A **curated Skyrim Special Edition modlist**, based on the locally assembled v0.0.3 profile, paired with a required [custom AI and integration Core](https://github.com/jikovec/sauriils-skyrim-awakened-core).
 
-**Status: reference-only development preview.** This repository contains **no mod archives or files** and does not constitute a working Nexus Vortex Collection or a one-click install. The original on-machine game reached static integration checks, but gameplay and the v0.0.3 new-game path have not been accepted in normal play.
+**Status: reference-only development preview.** This repository contains **no mod archives or files** and does not constitute a working Nexus Vortex Collection or a one-click install. The catalog documents the historical v0.0.3 baseline. Newer private v0.0.6 stability-candidate work is not a released Collection, and it does not change the pinned reference catalog. See [current compatibility and release status](docs/engineering/compatibility.md).
 
 ## Contents
 
